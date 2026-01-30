@@ -59,3 +59,4 @@ apps/guatemala/resources/android/huawei/agconnect-services.json
 apps/guatemala/resources/ios/daon/license.txt
 apps/guatemala/resources/ios/google_services/GoogleService-Info.plist
 apps/guatemala/resources/firebase-config.ts
+.angular/*
